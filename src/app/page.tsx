@@ -400,7 +400,7 @@ export default function SalesPage() {
               <div className="flex justify-center">
                 {/* SUPER KIT */}
                 <div className="bg-white rounded-[3rem] p-0 border-8 border-[#002147] flex flex-col w-full max-w-2xl shadow-[0_30px_60px_rgba(0,33,71,0.15)] relative overflow-visible transform md:scale-105 z-20">
-                  <div className="absolute -top-6 left-1/2 -translate-x-1/2 bg-red-600 text-white font-black px-8 py-2 rounded-full text-lg shadow-xl z-30 whitespace-nowrap">
+                  <div className="absolute -top-6 left-1/2 -translate-x-1/2 bg-red-600 text-white font-black px-8 py-2 rounded-full text-lg shadow-xl z-30 whitespace-nowrap animate-blink">
                     89% OFF
                   </div>
 

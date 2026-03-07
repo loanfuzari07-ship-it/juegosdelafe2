@@ -110,6 +110,10 @@ export default {
           '0%': { transform: 'scale(1)', boxShadow: '0 0 0 0 rgba(0, 128, 255, 0.4)' },
           '70%': { transform: 'scale(1.05)', boxShadow: '0 0 0 15px rgba(0, 128, 255, 0)' },
           '100%': { transform: 'scale(1)', boxShadow: '0 0 0 0 rgba(0, 128, 255, 0)' }
+        },
+        'blink': {
+          '0%, 100%': { opacity: '1' },
+          '50%': { opacity: '0.2' },
         }
       },
       animation: {
@@ -118,7 +122,8 @@ export default {
         'fade-in': 'fade-in 0.4s ease-out forwards',
         'slide-in': 'slide-in 0.3s ease-out forwards',
         'confetti': 'confetti 3s ease-out forwards',
-        'pulse-cta': 'pulse-cta 2s infinite'
+        'pulse-cta': 'pulse-cta 2s infinite',
+        'blink': 'blink 0.8s ease-in-out infinite'
       },
     },
   },
