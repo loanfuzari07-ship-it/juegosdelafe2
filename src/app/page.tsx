@@ -359,7 +359,7 @@ export default function SalesPage() {
                   },
                   { 
                     id: 'bonus-3',
-                    title: "Tarjetas de Memorización", 
+                    title: "Tarjetas de Memorización Bíblica", 
                     desc: "Tarjetas con versículos bíblicos para fortalecer la fe y la memoria de los niños.",
                     img: bonus3Img
                   },
@@ -414,10 +414,10 @@ export default function SalesPage() {
                       {[
                         { text: "+20 Juegos Bíblicos Increíbles", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
                         { text: "Guía Simple de Cómo Imprimir", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
-                        { text: "BONO: Álbum de Estampas Héroes de la Fe", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
+                        { text: "BONO: Álbum de figuritas: Jesús y los Héroes", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
                         { text: "BONO: Mi Primera Guía de Oración", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
                         { text: "BONO: Tarjetas de Memorización Bíblica", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
-                        { text: "BONO: 6 Juegos Bíblicos Online Interactivos", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
+                        { text: "BONO: Dibujos Animados Bíblicos", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
                         { text: "Soporte y Acceso Vitalicio", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
                         { text: "30 Días de Garantía", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> }
                       ].map((item, i) => (
