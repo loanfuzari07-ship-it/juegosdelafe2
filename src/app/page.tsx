@@ -435,7 +435,7 @@ export default function SalesPage() {
                       <div className="text-7xl md:text-8xl font-headline font-black text-success drop-shadow-sm">$ 9.90</div>
                     </div>
                     <Button 
-                      onClick={() => handleCheckoutRedirect('https://pay.wiapy.com/3HL8yRrfWx')}
+                      onClick={() => handleCheckoutRedirect('https://pay.hotmart.com/A104797452G?checkoutMode=10')}
                       size="lg" 
                       className="h-16 md:h-20 w-full text-lg md:text-2xl font-black bg-success text-white hover:bg-success/90 rounded-full shadow-[0_15px_40px_rgba(51,168,31,0.4)] transition-all hover:scale-105 active:scale-95 animate-pulse-cta"
                     >
