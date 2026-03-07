@@ -63,8 +63,8 @@ export default function SalesPage() {
     <div className="min-h-screen flex flex-col relative overflow-hidden bg-white">
       <main className="flex-1 w-full mx-auto flex flex-col items-center max-w-none">
         
-        {/* HERO SECTION - EXPANDED BACKGROUND */}
-        <section className="relative w-full pt-4 pb-16 md:pt-8 md:pb-24 px-4 overflow-hidden bg-transparent">
+        {/* HERO SECTION */}
+        <section className="relative w-full pt-4 pb-16 md:pt-8 md:pb-24 px-4 overflow-hidden">
            {/* Background Image Layer */}
            <div 
              className="absolute inset-0 z-0 pointer-events-none"
@@ -84,7 +84,7 @@ export default function SalesPage() {
                   {heroMainImg ? (
                     <Image 
                       src={heroMainImg}
-                      alt="Kit Divina Diversão - Crianças na Mesa"
+                      alt="Kit Juegos de la Fe"
                       fill
                       className="object-contain"
                       priority
@@ -95,12 +95,12 @@ export default function SalesPage() {
 
               {/* Headline */}
               <h1 className="text-4xl md:text-7xl font-headline font-black leading-tight text-[#002147] px-2 drop-shadow-sm">
-                Tire seus filhos das telas e <span className="text-accent block md:inline mt-2 md:mt-0">traga-os para a mesa com Jesus!</span>
+                Saca a tus hijos de las pantallas y <span className="text-accent block md:inline mt-2 md:mt-0">¡llévalos a la mesa con Jesús!</span>
               </h1>
 
               {/* Subheadline */}
               <p className="text-xl md:text-3xl text-[#002147]/80 font-bold max-w-4xl mx-auto leading-relaxed px-4">
-                Transforme o tempo em família no momento mais esperado do dia e ensine os valores bíblicos através da diversão.
+                Transforma el tiempo en familia en el momento más esperado del día y enseña valores bíblicos a través de la diversión.
               </p>
            </div>
         </section>
@@ -131,7 +131,7 @@ export default function SalesPage() {
               {/* DETAILED GAMES LIST SECTION */}
               <div className="space-y-12 md:space-y-16">
                 <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">
-                  São +20 Jogos Bíblicos Incríveis!
+                  ¡Son +20 Juegos Bíblicos Increíbles!
                 </h2>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
@@ -141,15 +141,15 @@ export default function SalesPage() {
                       <div className="bg-[#F5C73D] p-3 rounded-full text-white">
                         <Brain className="w-6 h-6 md:w-8 md:h-8" />
                       </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Memória e Associação</h3>
+                      <h3 className="text-2xl md:text-3xl font-headline font-black">Memoria y Asociación</h3>
                     </div>
                     <ul className="space-y-3">
                       {[
-                        "Jogo da Memória Versículos",
-                        "Jogos da Memória – Casais Bíblicos",
+                        "Juego de Memoria de Versículos",
+                        "Memoria – Parejas Bíblicas",
                         "Mico Bíblico",
-                        "Mico Bíblico Casais",
-                        "Dominó – Milagres de Jesus"
+                        "Mico Bíblico Parejas",
+                        "Dominó – Milagros de Jesús"
                       ].map((game, i) => (
                         <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
                           <div className="w-2 h-2 rounded-full bg-[#F5C73D] mt-2.5 shrink-0" />
@@ -165,17 +165,17 @@ export default function SalesPage() {
                       <div className="bg-[#0080FF] p-3 rounded-full text-white">
                         <HelpCircle className="w-6 h-6 md:w-8 md:h-8" />
                       </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Perguntas e Descoberta</h3>
+                      <h3 className="text-2xl md:text-3xl font-headline font-black">Preguntas y Descubrimiento</h3>
                     </div>
                     <ul className="space-y-3">
                       {[
-                        "Quem Sou Eu Bíblico",
-                        "Quem Sou Eu Casais",
-                        "Que Livro é Esse",
+                        "Quién Soy Yo Bíblico",
+                        "Quién Soy Yo Parejas",
+                        "¿Qué Libro es Este?",
                         "Quiz Bíblico",
-                        "Tá na Bíblia",
-                        "Verdade ou Mentira Bíblico",
-                        "Jogo das 3 Pistas"
+                        "Está en la Biblia",
+                        "Verdad o Mentira Bíblico",
+                        "Juego de las 3 Pistas"
                       ].map((game, i) => (
                         <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
                           <div className="w-2 h-2 rounded-full bg-[#0080FF] mt-2.5 shrink-0" />
@@ -191,15 +191,15 @@ export default function SalesPage() {
                       <div className="bg-[#BDE630] p-3 rounded-full text-foreground">
                         <Dices className="w-6 h-6 md:w-8 md:h-8" />
                       </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Clássicos da Bíblia</h3>
+                      <h3 className="text-2xl md:text-3xl font-headline font-black">Clásicos de la Biblia</h3>
                     </div>
                     <ul className="space-y-3">
                       {[
-                        "Bingo de Jesus",
-                        "Jogo da Velha",
+                        "Bingo de Jesús",
+                        "Juego del Gato (3 en raya)",
                         "Uno Bíblico",
-                        "Super Trunfo Livros",
-                        "Siga a Cristo"
+                        "Super Triunfo Libros",
+                        "Sigue a Cristo"
                       ].map((game, i) => (
                         <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
                           <div className="w-2 h-2 rounded-full bg-[#BDE630] mt-2.5 shrink-0" />
@@ -215,15 +215,15 @@ export default function SalesPage() {
                       <div className="bg-[#33A81F] p-3 rounded-full text-white">
                         <Puzzle className="w-6 h-6 md:w-8 md:h-8" />
                       </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Atividade e Desafios</h3>
+                      <h3 className="text-2xl md:text-3xl font-headline font-black">Actividades y Desafíos</h3>
                     </div>
                     <ul className="space-y-3">
                       {[
-                        "Biblicamente",
-                        "Encontre – Spot It",
-                        "Jogo das Emoções Bíblicas",
-                        "Passatempo Bíblico",
-                        "Quebra-Cabeças"
+                        "Bíblicamente",
+                        "Encuéntralo – Spot It",
+                        "Juego de Emociones Bíblicas",
+                        "Pasatiempo Bíblico",
+                        "Rompecabezas"
                       ].map((game, i) => (
                         <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
                           <div className="w-2 h-2 rounded-full bg-[#33A81F] mt-2.5 shrink-0" />
@@ -237,21 +237,21 @@ export default function SalesPage() {
            </div>
         </section>
 
-        {/* BENEFITS SECTION - UNIQUE LIGHT BLUE BACKGROUND */}
+        {/* BENEFITS SECTION */}
         <section className="w-full bg-[#F0F7FF] py-16 md:py-24 px-4">
            <div className="max-w-6xl mx-auto space-y-12 md:space-y-16">
               <div className="text-center space-y-6">
                 <h2 className="text-3xl md:text-6xl font-headline font-black text-foreground px-4 leading-tight">
-                  O Kit Jogos da Fé foi criado exatamente para:
+                  El Kit Juegos de la Fe fue creado exactamente para:
                 </h2>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 px-4">
                 {[
-                  "Tornar o aprendizado da Bíblia mais interessante",
-                  "Criar momentos especiais em família",
-                  "Diminuir drasticamente o tempo de tela",
-                  "Ensinar valores cristãos de forma leve e natural"
+                  "Hacer el aprendizaje de la Biblia más interesante",
+                  "Crear momentos especiales en familia",
+                  "Disminuir drásticamente el tiempo de pantalla",
+                  "Enseñar valores cristianos de forma ligera y natural"
                 ].map((benefit, i) => (
                   <div key={i} className="flex flex-col items-center text-center gap-8 bg-white p-12 md:p-16 rounded-[3rem] shadow-xl border-2 border-primary/5 group hover:shadow-2xl transition-all">
                     <div className="bg-[#BDE630] text-white p-5 rounded-[2.5rem] shadow-lg group-hover:scale-110 transition-transform">
@@ -269,7 +269,7 @@ export default function SalesPage() {
         {/* HOW IT WORKS */}
         <section className="w-full bg-background py-16 md:py-24 px-4">
            <div className="max-w-6xl mx-auto space-y-12 md:space-y-20">
-              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">E é tudo muito simples...</h2>
+              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Y todo es muy sencillo...</h2>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <Card className="border-none bg-white rounded-[3rem] hover:shadow-2xl transition-all overflow-hidden group">
                   <CardContent className="p-10 md:p-12 space-y-6 text-center">
@@ -277,9 +277,9 @@ export default function SalesPage() {
                       <Mail className="w-10 h-10" />
                     </div>
                     <div className="space-y-4">
-                      <h4 className="text-2xl md:text-3xl font-headline font-black text-foreground">1. Receba Agora</h4>
+                      <h4 className="text-2xl md:text-3xl font-headline font-black text-foreground">1. Recíbelo Ahora</h4>
                       <p className="text-foreground/70 text-lg md:text-xl font-bold leading-relaxed">
-                        Receba todo o material no seu E-mail e <span className="text-success font-black">WhatsApp</span>
+                        Recibe todo el material en tu E-mail y <span className="text-success font-black">WhatsApp</span>
                       </p>
                     </div>
                   </CardContent>
@@ -291,9 +291,9 @@ export default function SalesPage() {
                       <Printer className="w-10 h-10" />
                     </div>
                     <div className="space-y-4">
-                      <h4 className="text-2xl md:text-3xl font-headline font-black text-foreground">2. Imprima Fácil</h4>
+                      <h4 className="text-2xl md:text-3xl font-headline font-black text-foreground">2. Imprime Fácil</h4>
                       <p className="text-foreground/70 text-lg md:text-xl font-bold leading-relaxed">
-                        Enviamos junto um guia simples de como imprimir e guardar pra não ter erros.
+                        Enviamos una guía simple de cómo imprimir y guardar para que no haya errores.
                       </p>
                     </div>
                   </CardContent>
@@ -305,9 +305,9 @@ export default function SalesPage() {
                       <Sparkles className="w-10 h-10" />
                     </div>
                     <div className="space-y-4">
-                      <h4 className="text-2xl md:text-3xl font-headline font-black text-foreground">3. Divirtam-se</h4>
+                      <h4 className="text-2xl md:text-3xl font-headline font-black text-foreground">3. ¡Diviértanse!</h4>
                       <p className="text-foreground/70 text-lg md:text-xl font-bold leading-relaxed">
-                        Crie momentos inesquecíveis em família com muitas diversão e fé!
+                        ¡Crea momentos inolvidables en familia con mucha diversión y fe!
                       </p>
                     </div>
                   </CardContent>
@@ -320,7 +320,7 @@ export default function SalesPage() {
                     <Info className="w-10 h-10 text-primary shrink-0" />
                   </div>
                   <p className="text-xl md:text-3xl font-black text-foreground leading-tight">
-                    Todos os jogos vem com manual e instruções de como jogar, simples e fácil.
+                    Todos los juegos vienen con manual e instrucciones de cómo jugar, simple y fácil.
                   </p>
                 </div>
               </div>
@@ -330,13 +330,13 @@ export default function SalesPage() {
         {/* TESTIMONIALS */}
         <section className="w-full bg-[#F0F7FF] py-16 md:py-24 px-4 text-center">
            <div className="max-w-6xl mx-auto space-y-12 md:space-y-16 text-center">
-              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Quem comprou, amou:</h2>
+              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Quienes lo compraron, lo amaron:</h2>
               <div className="max-w-5xl mx-auto">
                 <div className="relative w-full rounded-[3rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.15)]">
                   {testimonialsImg ? (
                     <Image 
                       src={testimonialsImg}
-                      alt="Depoimentos de clientes"
+                      alt="Testimonios de clientes"
                       width={1200}
                       height={800}
                       className="w-full h-auto"
@@ -353,38 +353,38 @@ export default function SalesPage() {
            <div className="max-w-6xl mx-auto space-y-12 md:space-y-20">
               <div className="text-center space-y-4">
                 <h2 className="text-3xl md:text-6xl font-headline font-black text-foreground px-4 leading-tight">
-                  Receba 4 bônus especiais comprando hoje:
+                  Recibe 4 bonos especiales comprando hoy:
                 </h2>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
                 {[
                   { 
                     id: 'bonus-1',
-                    title: "Albúm de Figurinhas Heróis da Fé", 
-                    desc: "Figurinhas Incríveis para colar, aprender e se inspirar! Com todos os considerados Heróis da Fé",
+                    title: "Álbum de Estampas Héroes de la Fe", 
+                    desc: "¡Estampas increíbles para pegar, aprender e inspirarse! Con todos los considerados Héroes de la Fe.",
                     img: bonus1Img
                   },
                   { 
                     id: 'bonus-2',
-                    title: "Meu Primeiro Guia de Oração", 
-                    desc: "Um super guia divertido ensinando a criança a orar, com atividades para desenvolver o Espiritual.",
+                    title: "Mi Primera Guía de Oración", 
+                    desc: "Una súper guía divertida enseñando al niño a orar, con actividades para desarrollar su espiritualidad.",
                     img: bonus2Img
                   },
                   { 
                     id: 'bonus-3',
-                    title: "Cartões de Memorização", 
-                    desc: "Cartões de memorização Bíblica, para sua criança ter a Palavra de Deus na ponta da língua.",
+                    title: "Tarjetas de Memorización", 
+                    desc: "Tarjetas de memorización bíblica, para que tu hijo tenga la Palabra de Dios siempre presente.",
                     img: bonus3Img
                   },
                   { 
                     id: 'bonus-4',
-                    title: "6 Jogos Bíblicos Online Interativos", 
-                    desc: "A tela também pode ser sua aliada. Você terá acesso a 6 jogos bíblicos interativos, pra jogar direto do celular, tablet ou computador.",
+                    title: "6 Juegos Bíblicos Online Interactivos", 
+                    desc: "La pantalla también puede ser tu aliada. Tendrás acceso a 6 juegos bíblicos interactivos para jugar desde el celular o tablet.",
                     img: bonus4Img
                   }
                 ].map((bonus, i) => (
                   <div key={i} className="bg-background p-8 rounded-[3rem] border-4 border-primary border-dashed relative shadow-2xl hover:scale-[1.02] transition-transform flex flex-col items-center">
-                    <div className="absolute -top-6 -left-6 bg-primary text-foreground font-black px-6 py-2 rounded-full text-sm md:text-base shadow-lg z-10">BÔNUS {i+1}</div>
+                    <div className="absolute -top-6 -left-6 bg-primary text-foreground font-black px-6 py-2 rounded-full text-sm md:text-base shadow-lg z-10">BONO {i+1}</div>
                     <div className="space-y-6 w-full text-center">
                       <div className="relative w-full aspect-square rounded-[2rem] overflow-hidden shadow-xl border-4 border-white mb-6">
                          {bonus.img ? (
@@ -409,7 +409,7 @@ export default function SalesPage() {
         {/* OFFER BOX */}
         <section id="offer" ref={offerRef} className="w-full bg-[#F0F7FF] py-16 md:py-24 px-4">
            <div className="max-w-6xl mx-auto space-y-16 md:space-y-24">
-              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Escolha o melhor kit para você:</h2>
+              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Elige el mejor kit para ti:</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
                 
                 {/* PLANO BÁSICO */}
@@ -420,8 +420,8 @@ export default function SalesPage() {
                   <div className="p-8 md:p-12 flex-1 space-y-6">
                     <div className="space-y-4">
                       {[
-                        { text: "+20 Jogos Bíblicos Incríveis", icon: <CheckCircle2 className="w-6 h-6 text-muted-foreground shrink-0" /> },
-                        { text: "Guia Simples de Como Imprimir", icon: <CheckCircle2 className="w-6 h-6 text-muted-foreground shrink-0" /> }
+                        { text: "+20 Juegos Bíblicos Increíbles", icon: <CheckCircle2 className="w-6 h-6 text-muted-foreground shrink-0" /> },
+                        { text: "Guía Simple de Cómo Imprimir", icon: <CheckCircle2 className="w-6 h-6 text-muted-foreground shrink-0" /> }
                       ].map((item, i) => (
                         <div key={i} className="flex items-center gap-4 text-left p-4 rounded-2xl bg-muted/20">
                           {item.icon}
@@ -432,13 +432,13 @@ export default function SalesPage() {
                   </div>
 
                   <div className="p-8 md:p-12 bg-white space-y-6 text-center border-t border-border">
-                    <div className="text-5xl md:text-6xl font-headline font-black text-foreground">R$ 10,00</div>
+                    <div className="text-5xl md:text-6xl font-headline font-black text-foreground">$ 10.00</div>
                     <Button 
                       onClick={() => handleCheckoutRedirect('https://pay.wiapy.com/4aPzCYv-am')}
                       size="lg" 
                       className="h-16 w-full text-xl font-black bg-foreground text-white hover:bg-foreground/90 rounded-full transition-all"
                     >
-                      QUERO O KIT BÁSICO
+                      QUIERO EL KIT BÁSICO
                     </Button>
                   </div>
                 </div>
@@ -446,24 +446,24 @@ export default function SalesPage() {
                 {/* SUPER KIT */}
                 <div className="bg-white rounded-[3rem] p-0 border-8 border-[#002147] flex flex-col h-full shadow-[0_30px_60px_rgba(0,33,71,0.15)] relative overflow-visible transform md:scale-105 z-20">
                   <div className="absolute -top-6 left-1/2 -translate-x-1/2 bg-red-600 text-white font-black px-8 py-2 rounded-full text-lg shadow-xl z-30 animate-pulse whitespace-nowrap">
-                    🔥 MAIS VENDIDO
+                    🔥 MÁS VENDIDO
                   </div>
 
                   <div className="bg-[#002147] py-10 px-8 text-center rounded-t-[1.5rem]">
-                    <h3 className="text-3xl md:text-5xl font-headline font-black text-white">SUPER KIT</h3>
+                    <h3 className="text-3xl md:text-5xl font-headline font-black text-white">SÚPER KIT</h3>
                   </div>
 
                   <div className="p-8 md:p-10 flex-1 relative z-10 space-y-6">
                     <div className="space-y-4">
                       {[
-                        { text: "+20 Jogos Bíblicos Incríveis", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
-                        { text: "Guia Simples de Como Imprimir", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
-                        { text: "BÔNUS: Albúm de Figurinhas Heróis da Fé", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
-                        { text: "BÔNUS: Meu Primeiro Guia de Oração", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
-                        { text: "BÔNUS: Cartões de Memorização Bíblica", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
-                        { text: "BÔNUS: 6 Jogos Bíblicos Online Interativos", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
-                        { text: "Suporte e Acesso Vitalício", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
-                        { text: "30 Dias de Garantia", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> }
+                        { text: "+20 Juegos Bíblicos Increíbles", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
+                        { text: "Guía Simple de Cómo Imprimir", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
+                        { text: "BONO: Álbum de Estampas Héroes de la Fe", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
+                        { text: "BONO: Mi Primera Guía de Oración", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
+                        { text: "BONO: Tarjetas de Memorización Bíblica", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
+                        { text: "BONO: 6 Juegos Bíblicos Online Interactivos", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
+                        { text: "Soporte y Acceso Vitalicio", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> },
+                        { text: "30 Días de Garantía", icon: <CheckCircle2 className="w-6 h-6 text-success shrink-0" /> }
                       ].map((item, i) => (
                         <div key={i} className="flex items-center gap-4 text-left bg-background p-4 rounded-2xl shadow-sm border border-[#002147]/10">
                           {item.icon}
@@ -475,20 +475,20 @@ export default function SalesPage() {
 
                   <div className="p-8 md:p-12 bg-[#002147]/5 space-y-6 text-center relative z-10 border-t border-[#002147]/20">
                     <div className="space-y-1">
-                      <span className="text-muted-foreground line-through text-lg font-bold">De R$ 127,00 por</span>
-                      <div className="text-7xl md:text-8xl font-headline font-black text-success drop-shadow-sm">R$ 27,00</div>
+                      <span className="text-muted-foreground line-through text-lg font-bold">De $ 127.00 a</span>
+                      <div className="text-7xl md:text-8xl font-headline font-black text-success drop-shadow-sm">$ 27.00</div>
                     </div>
                     <Button 
                       onClick={() => handleCheckoutRedirect('https://pay.wiapy.com/3HL8yRrfWx')}
                       size="lg" 
                       className="h-16 md:h-20 w-full text-lg md:text-2xl font-black bg-success text-white hover:bg-success/90 rounded-full shadow-[0_15px_40px_rgba(51,168,31,0.4)] transition-all hover:scale-105 active:scale-95 animate-pulse-cta"
                     >
-                      QUERO O SUPER KIT
+                      QUIERO EL SÚPER KIT
                     </Button>
                     <div className="flex justify-center">
                       <div className="flex items-center gap-2 font-black text-sm md:text-base text-black">
                         <Lock className="w-5 h-5 text-success" />
-                        <span>Acesso imediato • Pagamento 100% Seguro</span>
+                        <span>Acceso inmediato • Pago 100% Seguro</span>
                       </div>
                     </div>
                   </div>
@@ -505,16 +505,16 @@ export default function SalesPage() {
               {guaranteeBadgeImg ? (
                 <Image 
                   src={guaranteeBadgeImg}
-                  alt="Garantia de 30 Dias"
+                  alt="Garantía de 30 Días"
                   fill
                   className="object-contain"
                 />
               ) : null}
             </div>
             <div className="space-y-4">
-              <h2 className="text-3xl md:text-5xl font-headline font-black text-foreground">Garantia Total de 30 dias</h2>
+              <h2 className="text-3xl md:text-5xl font-headline font-black text-foreground">Garantía Total de 30 días</h2>
               <p className="text-xl md:text-2xl text-foreground/80 font-bold px-2 leading-relaxed">
-                Se você não ficar 100% satisfeito com o material, devolvemos seu dinheiro integralmente em até 30 dias. Simples e sem burocracia.
+                Si no quedas 100% satisfecho con el material, te devolvemos tu dinero íntegramente en un plazo de 30 días. Simple y sin complicaciones.
               </p>
             </div>
           </div>
@@ -523,36 +523,36 @@ export default function SalesPage() {
         {/* FAQ */}
         <section className="w-full bg-background py-16 md:py-24 px-4">
           <div className="max-w-4xl mx-auto space-y-12 md:space-y-20">
-            <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Dúvidas Frequentes</h2>
+            <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Preguntas Frecuentes</h2>
             <Accordion type="single" collapsible className="w-full space-y-4">
               {[
                 { 
-                  q: "Esses jogos realmente ajudam as crianças a aprender a Bíblia?", 
-                  a: "Sim. As crianças aprendem muito mais quando participam ativamente das histórias.\nOs jogos foram pensados justamente para transformar o ensino bíblico em momentos divertidos e fáceis de entender." 
+                  q: "¿Estos juegos realmente ayudan a los niños a aprender la Biblia?", 
+                  a: "Sí. Los niños aprenden mucho más cuando participan activamente en las historias.\nLos juegos fueron diseñados justamente para transformar la enseñanza bíblica en momentos divertidos y fáciles de entender." 
                 },
                 { 
-                  q: "Preciso comprar algum material especial?", 
-                  a: "Não.\nOs jogos são prontos para imprimir e podem ser utilizados com materiais simples que você já tem em casa, como papel, tesoura e canetas." 
+                  q: "¿Necesito comprar algún material especial?", 
+                  a: "No.\nLos juegos están listos para imprimir y se pueden utilizar con materiales simples que ya tienes en casa, como papel, tijeras y colores." 
                 },
                 { 
-                  q: "Para qual idade os jogos são indicados?", 
-                  a: "Os jogos foram pensados principalmente para crianças de 4 a 12 anos, podendo ser adaptados facilmente para diferentes idades." 
+                  q: "¿Para qué edad están recomendados los juegos?", 
+                  a: "Los juegos fueron pensados principalmente para niños de 4 a 12 años, pudiendo adaptarse fácilmente a diferentes edades." 
                 },
                 { 
-                  q: "Eu preciso ter experiência ensinando a Bíblia?", 
-                  a: "Não.\nOs jogos são simples e fáceis de aplicar. Mesmo que você nunca tenha ensinado antes, conseguirá usar as atividades sem dificuldade." 
+                  q: "¿Necesito tener experiencia enseñando la Biblia?", 
+                  a: "No.\nLos juegos son simples y fáciles de aplicar. Incluso si nunca has enseñado antes, podrás usar las actividades sin dificultad." 
                 },
                 { 
-                  q: "Como recebo o material?", 
-                  a: "Assim que o pagamento for confirmado, você receberá o material digital diretamente no seu e-mail e também pelo WhatsApp." 
+                  q: "¿Cómo recibo el material?", 
+                  a: "Tan pronto como se confirme el pago, recibirás el material digital directamente en tu e-mail y también por WhatsApp." 
                 },
                 { 
-                  q: "Por quanto tempo terei acesso?", 
-                  a: "O material é seu e poderá ser utilizado sempre que quiser.\nVocê poderá baixar e imprimir os jogos quantas vezes desejar." 
+                  q: "¿Por cuánto tiempo tendré acceso?", 
+                  a: "El material es tuyo y podrás utilizarlo siempre que quieras.\nPodrás descargar e imprimir los juegos las veces que desees." 
                 },
                 { 
-                  q: "E se eu não gostar?", 
-                  a: "Você terá 30 dias de garantia.\nSe por qualquer motivo achar que o material não é para você, basta solicitar o reembolso dentro desse período." 
+                  q: "¿Y si no me gusta?", 
+                  a: "Tienes 30 días de garantía.\nSi por cualquier motivo sientes que el material no es para ti, solo solicita el reembolso dentro de ese período." 
                 }
               ].map((item, i) => (
                 <AccordionItem key={i} value={`item-${i}`} className="border-b-4 border-primary/10 px-4 md:px-8 py-2 hover:bg-primary/5 transition-colors rounded-[2rem] bg-white">
@@ -573,37 +573,37 @@ export default function SalesPage() {
                 {footerBrandImg ? (
                   <Image 
                     src={footerBrandImg}
-                    alt="Kit Divina Diversão"
+                    alt="Kit Juegos de la Fe"
                     fill
                     className="object-contain"
                   />
                 ) : null}
               </div>
               <div className="space-y-2">
-                <p className="text-lg font-bold">© 2026 Todos os direitos reservados.</p>
-                <p className="text-sm font-medium opacity-80">Ensinando a Palavra de forma divertida e em família.</p>
+                <p className="text-lg font-bold">© 2026 Todos los derechos reservados.</p>
+                <p className="text-sm font-medium opacity-80">Enseñando la Palabra de forma divertida y en familia.</p>
               </div>
            </div>
 
            <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 border-y border-white/10 py-12">
               <div className="space-y-6 text-center md:text-left">
-                <h4 className="text-lg font-black uppercase tracking-widest opacity-60">Links</h4>
+                <h4 className="text-lg font-black uppercase tracking-widest opacity-60">Enlaces</h4>
                 <ul className="space-y-4">
-                  <li><button className="text-xl md:text-2xl font-bold hover:underline">Política de Privacidade</button></li>
-                  <li><button className="text-xl md:text-2xl font-bold hover:underline">Termos de Uso</button></li>
+                  <li><button className="text-xl md:text-2xl font-bold hover:underline">Política de Privacidad</button></li>
+                  <li><button className="text-xl md:text-2xl font-bold hover:underline">Términos de Uso</button></li>
                 </ul>
               </div>
 
               <div className="space-y-6 text-center md:text-left">
-                <h4 className="text-lg font-black uppercase tracking-widest opacity-60">Suporte</h4>
+                <h4 className="text-lg font-black uppercase tracking-widest opacity-60">Soporte</h4>
                 <ul className="space-y-4">
                   <li className="flex items-center justify-center md:justify-start gap-3 text-base sm:text-xl md:text-2xl font-bold">
                     <Mail className="w-5 h-5 md:w-6 md:h-6 shrink-0" />
-                    <span className="break-words">suporte.sabidinhokids@gmail.com</span>
+                    <span className="break-words">soporte.sabidinhokids@gmail.com</span>
                   </li>
                   <li className="flex items-center justify-center md:justify-start gap-4 text-xl md:text-2xl font-bold">
                     <HelpCircle className="w-6 h-6 shrink-0" />
-                    <span>Resposta em até 24h</span>
+                    <span>Respuesta en hasta 24h</span>
                   </li>
                 </ul>
               </div>

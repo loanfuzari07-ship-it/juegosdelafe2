@@ -3,8 +3,8 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Kit Jogos da Fé - Jogos Bíblicos Interativos',
-  description: 'Diversão e crescimento para toda a família!',
+  title: 'Kit Juegos de la Fe - Juegos Bíblicos Interactivos',
+  description: '¡Diversión y crecimiento para toda la familia!',
 };
 
 export default function RootLayout({
@@ -13,7 +13,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR">
+    <html lang="es">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
