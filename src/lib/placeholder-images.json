@@ -14,145 +14,115 @@
     },
     {
       "id": "hero-imgur",
-      "description": "Imagem principal dos jogos bíblicos",
+      "description": "Imagen principal de los juegos bíblicos",
       "imageUrl": "https://i.imgur.com/5O1BtKA.png",
       "imageHint": "biblical games"
     },
     {
       "id": "hero-main-new",
-      "description": "Imagem principal do Kit - Família com Jesus",
+      "description": "Imagen principal del Kit - Familia con Jesús",
       "imageUrl": "https://i.imgur.com/X3YGola.png",
       "imageHint": "children bible"
     },
     {
       "id": "logo-imgur",
-      "description": "Logo do projeto Divina Diversão",
+      "description": "Logo del proyecto Divina Diversión",
       "imageUrl": "https://i.imgur.com/kCt4367.png",
       "imageHint": "bible logo"
     },
     {
       "id": "vitrine-1",
-      "description": "Jogo Bíblico 1",
-      "imageUrl": "https://i.imgur.com/UkDozZR.png",
+      "description": "Juego Bíblico 1",
+      "imageUrl": "https://i.imgur.com/ksD0hpZ.png",
       "imageHint": "biblical game"
     },
     {
       "id": "vitrine-2",
-      "description": "Jogo Bíblico 2",
-      "imageUrl": "https://i.imgur.com/ykeTNc3.png",
+      "description": "Juego Bíblico 2",
+      "imageUrl": "https://i.imgur.com/sD0xbO4.png",
       "imageHint": "biblical game"
     },
     {
       "id": "vitrine-3",
-      "description": "Jogo Bíblico 3",
-      "imageUrl": "https://i.imgur.com/zReXy8x.png",
+      "description": "Juego Bíblico 3",
+      "imageUrl": "https://i.imgur.com/GSVjjQ0.png",
       "imageHint": "biblical game"
     },
     {
       "id": "vitrine-4",
-      "description": "Jogo Bíblico 4",
-      "imageUrl": "https://i.imgur.com/QXTqEG5.png",
+      "description": "Juego Bíblico 4",
+      "imageUrl": "https://i.imgur.com/GUz3c8i.png",
       "imageHint": "biblical game"
     },
     {
       "id": "vitrine-5",
-      "description": "Jogo Bíblico 5",
-      "imageUrl": "https://i.imgur.com/tYHRM8C.png",
+      "description": "Juego Bíblico 5",
+      "imageUrl": "https://i.imgur.com/UkDozZR.png",
       "imageHint": "biblical game"
     },
     {
       "id": "vitrine-6",
-      "description": "Jogo Bíblico 6",
-      "imageUrl": "https://i.imgur.com/AqQYR78.png",
+      "description": "Juego Bíblico 6",
+      "imageUrl": "https://i.imgur.com/ykeTNc3.png",
       "imageHint": "biblical game"
     },
     {
       "id": "vitrine-7",
-      "description": "Jogo Bíblico 7",
-      "imageUrl": "https://i.imgur.com/kaQVXnE.png",
+      "description": "Juego Bíblico 7",
+      "imageUrl": "https://i.imgur.com/zReXy8x.png",
       "imageHint": "biblical game"
     },
     {
       "id": "vitrine-8",
-      "description": "Jogo Bíblico 8",
-      "imageUrl": "https://i.imgur.com/ASzpRcZ.png",
-      "imageHint": "biblical game"
-    },
-    {
-      "id": "vitrine-9",
-      "description": "Jogo Bíblico 9",
-      "imageUrl": "https://i.imgur.com/36Sk0fJ.png",
-      "imageHint": "biblical game"
-    },
-    {
-      "id": "vitrine-10",
-      "description": "Jogo Bíblico 10",
-      "imageUrl": "https://i.imgur.com/Z5WBoyP.png",
-      "imageHint": "biblical game"
-    },
-    {
-      "id": "vitrine-11",
-      "description": "Jogo Bíblico 11",
-      "imageUrl": "https://i.imgur.com/VtY5dY1.png",
-      "imageHint": "biblical game"
-    },
-    {
-      "id": "vitrine-12",
-      "description": "Jogo Bíblico 12",
-      "imageUrl": "https://i.imgur.com/13Yj6CS.png",
-      "imageHint": "biblical game"
-    },
-    {
-      "id": "vitrine-13",
-      "description": "Jogo Bíblico 13",
+      "description": "Juego Bíblico 8",
       "imageUrl": "https://i.imgur.com/xBqf6ap.png",
       "imageHint": "biblical game"
     },
     {
       "id": "bonus-1",
-      "description": "Álbum de Figurinhas Heróis da Fé",
+      "description": "Álbum de Estampas Héroes de la Fe",
       "imageUrl": "https://i.imgur.com/O3Zfyr6.png",
       "imageHint": "biblical stickers album"
     },
     {
       "id": "bonus-2",
-      "description": "Meu Primeiro Guia de Oração",
+      "description": "Mi Primera Guía de Oración",
       "imageUrl": "https://i.imgur.com/CFS8rJH.png",
       "imageHint": "prayer guide for kids"
     },
     {
       "id": "bonus-3",
-      "description": "Cartões de Memorização",
+      "description": "Tarjetas de Memorización",
       "imageUrl": "https://i.imgur.com/Kmm6K7f.png",
       "imageHint": "bible memory cards"
     },
     {
       "id": "bonus-4",
-      "description": "6 Jogos Bíblicos Online Interativos",
+      "description": "6 Juegos Bíblicos Online Interactivos",
       "imageUrl": "https://i.imgur.com/MM4tHfR.png",
       "imageHint": "online games"
     },
     {
       "id": "hero-new-imgur",
-      "description": "Nova imagem Hero da página inicial",
+      "description": "Nueva imagen Hero de la página inicial",
       "imageUrl": "https://i.imgur.com/5O1BtKA.png",
       "imageHint": "biblical games kit"
     },
     {
       "id": "offer-display",
-      "description": "Display dos itens do Kit Divina Diversão",
+      "description": "Display de los ítems del Kit Divina Diversão",
       "imageUrl": "https://i.imgur.com/nZglMkp.png",
       "imageHint": "biblical kit"
     },
     {
       "id": "guarantee-badge",
-      "description": "Selo de Garantia",
+      "description": "Sello de Garantía",
       "imageUrl": "https://i.imgur.com/BEeSmlX.png",
       "imageHint": "guarantee badge"
     },
     {
       "id": "testimonials-full",
-      "description": "Depoimentos de clientes",
+      "description": "Testimonios de clientes",
       "imageUrl": "https://i.imgur.com/FemZeF5.png",
       "imageHint": "customer reviews"
     },
@@ -164,7 +134,7 @@
     },
     {
       "id": "hero-pattern",
-      "description": "Padrão de fundo para a seção hero",
+      "description": "Padrón de fondo para la sección hero",
       "imageUrl": "https://i.imgur.com/gDSB7iR.png",
       "imageHint": "playful pattern"
     }

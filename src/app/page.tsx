@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useState, useEffect, useRef } from 'react';
@@ -59,7 +60,7 @@ export default function SalesPage() {
       <main className="flex-1 w-full mx-auto flex flex-col items-center max-w-none">
         
         {/* HERO SECTION */}
-        <section className="relative w-full pt-4 pb-16 md:pt-8 md:pb-24 px-4 overflow-hidden">
+        <section className="relative w-full pt-4 pb-16 md:pt-8 md:pb-24 px-4 overflow-hidden min-h-[600px] md:min-h-[800px] flex flex-col justify-center">
            <div 
              className="absolute inset-0 z-0 pointer-events-none"
              style={{ 
@@ -96,128 +97,128 @@ export default function SalesPage() {
            </div>
         </section>
 
-        {/* WHAT YOU GET */}
-        <section className="w-full bg-white py-16 md:py-24 px-4">
-           <div className="max-w-6xl mx-auto space-y-12 md:space-y-20">
-              
-              <div className="relative w-full overflow-hidden py-4 -mt-12 md:-mt-20">
-                <div className="animate-marquee flex items-center gap-6">
-                  {[...vitrineImages, ...vitrineImages].map((img, i) => (
-                    <div key={`${img.id}-${i}`} className="relative w-64 h-80 md:w-80 md:h-[28rem] rounded-[2rem] overflow-hidden shadow-xl border-4 border-white shrink-0 group hover:scale-105 transition-transform cursor-default">
-                       {img.imageUrl ? (
-                         <Image 
-                           src={img.imageUrl}
-                           alt={img.description}
-                           fill
-                           className="object-cover"
-                           sizes="(max-width: 768px) 256px, 320px"
-                         />
-                       ) : null}
-                    </div>
-                  ))}
-                </div>
+        {/* VITRINE SECTION (Marquee) */}
+        <section className="w-full bg-white py-12 md:py-20 overflow-hidden">
+           <div className="relative w-full">
+              <div className="animate-marquee flex items-center gap-6">
+                {[...vitrineImages, ...vitrineImages].map((img, i) => (
+                  <div key={`${img.id}-${i}`} className="relative w-64 h-80 md:w-80 md:h-[28rem] rounded-[2rem] overflow-hidden shadow-xl border-4 border-white shrink-0 group hover:scale-105 transition-transform cursor-default">
+                     {img.imageUrl ? (
+                       <Image 
+                         src={img.imageUrl}
+                         alt={img.description}
+                         fill
+                         className="object-cover"
+                         sizes="(max-width: 768px) 256px, 320px"
+                       />
+                     ) : null}
+                  </div>
+                ))}
               </div>
+           </div>
+        </section>
 
-              <div className="space-y-12 md:space-y-16">
-                <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">
-                  Son +20 Juegos Bíblicos Increíbles
-                </h2>
-                
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-                  {/* Preguntas y Descubrimiento */}
-                  <div className="bg-[#F0F7FF] p-8 md:p-10 rounded-[3rem] shadow-sm border border-blue-100 flex flex-col gap-6">
-                    <div className="flex items-center gap-4">
-                      <div className="bg-[#0080FF] p-3 rounded-full text-white">
-                        <HelpCircle className="w-6 h-6 md:w-8 md:h-8" />
-                      </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Preguntas y Descubrimiento</h3>
+        {/* GAMES CONTENT */}
+        <section className="w-full bg-white pb-16 md:pb-24 px-4">
+           <div className="max-w-6xl mx-auto space-y-12 md:space-y-16">
+              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">
+                Son +20 Juegos Bíblicos Increíbles
+              </h2>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                {/* Preguntas y Descubrimiento */}
+                <div className="bg-[#F0F7FF] p-8 md:p-10 rounded-[3rem] shadow-sm border border-blue-100 flex flex-col gap-6">
+                  <div className="flex items-center gap-4">
+                    <div className="bg-[#0080FF] p-3 rounded-full text-white">
+                      <HelpCircle className="w-6 h-6 md:w-8 md:h-8" />
                     </div>
-                    <ul className="space-y-3">
-                      {[
-                        "¿Está en la Biblia?",
-                        "¿De qué libro de la Biblia es?",
-                        "¿Quién soy?",
-                        "Quiz bíblico",
-                        "Bíblicamente"
-                      ].map((game, i) => (
-                        <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
-                          <div className="w-2 h-2 rounded-full bg-[#0080FF] mt-2.5 shrink-0" />
-                          {game}
-                        </li>
-                      ))}
-                    </ul>
+                    <h3 className="text-2xl md:text-3xl font-headline font-black">Preguntas y Descubrimiento</h3>
                   </div>
+                  <ul className="space-y-3">
+                    {[
+                      "¿Está en la Biblia?",
+                      "¿De qué libro de la Biblia es?",
+                      "¿Quién soy?",
+                      "Quiz bíblico",
+                      "Bíblicamente"
+                    ].map((game, i) => (
+                      <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
+                        <div className="w-2 h-2 rounded-full bg-[#0080FF] mt-2.5 shrink-0" />
+                        {game}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
 
-                  {/* Memoria y Asociación */}
-                  <div className="bg-[#FFFCEB] p-8 md:p-10 rounded-[3rem] shadow-sm border border-yellow-100 flex flex-col gap-6">
-                    <div className="flex items-center gap-4">
-                      <div className="bg-[#F5C73D] p-3 rounded-full text-white">
-                        <Brain className="w-6 h-6 md:w-8 md:h-8" />
-                      </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Memoria y Asociación</h3>
+                {/* Memoria y Asociación */}
+                <div className="bg-[#FFFCEB] p-8 md:p-10 rounded-[3rem] shadow-sm border border-yellow-100 flex flex-col gap-6">
+                  <div className="flex items-center gap-4">
+                    <div className="bg-[#F5C73D] p-3 rounded-full text-white">
+                      <Brain className="w-6 h-6 md:w-8 md:h-8" />
                     </div>
-                    <ul className="space-y-3">
-                      {[
-                        "Juego de Memoria",
-                        "Juego de Memoria 2",
-                        "Dominó bíblico",
-                        "Uno bíblico"
-                      ].map((game, i) => (
-                        <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
-                          <div className="w-2 h-2 rounded-full bg-[#F5C73D] mt-2.5 shrink-0" />
-                          {game}
-                        </li>
-                      ))}
-                    </ul>
+                    <h3 className="text-2xl md:text-3xl font-headline font-black">Memoria y Asociación</h3>
                   </div>
+                  <ul className="space-y-3">
+                    {[
+                      "Juego de Memoria",
+                      "Juego de Memoria 2",
+                      "Dominó bíblico",
+                      "Uno bíblico"
+                    ].map((game, i) => (
+                      <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
+                        <div className="w-2 h-2 rounded-full bg-[#F5C73D] mt-2.5 shrink-0" />
+                        {game}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
 
-                  {/* Personajes e Historias */}
-                  <div className="bg-[#F7FBEB] p-8 md:p-10 rounded-[3rem] shadow-sm border border-secondary/20 flex flex-col gap-6">
-                    <div className="flex items-center gap-4">
-                      <div className="bg-[#BDE630] p-3 rounded-full text-foreground">
-                        <Users className="w-6 h-6 md:w-8 md:h-8" />
-                      </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Personajes e Historias</h3>
+                {/* Personajes e Historias */}
+                <div className="bg-[#F7FBEB] p-8 md:p-10 rounded-[3rem] shadow-sm border border-secondary/20 flex flex-col gap-6">
+                  <div className="flex items-center gap-4">
+                    <div className="bg-[#BDE630] p-3 rounded-full text-foreground">
+                      <Users className="w-6 h-6 md:w-8 md:h-8" />
                     </div>
-                    <ul className="space-y-3">
-                      {[
-                        "Animales del arca",
-                        "Juego del mono bíblico",
-                        "Parejas del mono bíblico",
-                        "Juego de las emociones bíblicas"
-                      ].map((game, i) => (
-                        <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
-                          <div className="w-2 h-2 rounded-full bg-[#BDE630] mt-2.5 shrink-0" />
-                          {game}
-                        </li>
-                      ))}
-                    </ul>
+                    <h3 className="text-2xl md:text-3xl font-headline font-black">Personajes e Historias</h3>
                   </div>
+                  <ul className="space-y-3">
+                    {[
+                      "Animales del arca",
+                      "Juego del mono bíblico",
+                      "Parejas del mono bíblico",
+                      "Juego de las emociones bíblicas"
+                    ].map((game, i) => (
+                      <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
+                        <div className="w-2 h-2 rounded-full bg-[#BDE630] mt-2.5 shrink-0" />
+                        {game}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
 
-                  {/* Desafíos y Actividades */}
-                  <div className="bg-[#F0F9F0] p-8 md:p-10 rounded-[3rem] shadow-sm border border-green-100 flex flex-col gap-6">
-                    <div className="flex items-center gap-4">
-                      <div className="bg-[#33A81F] p-3 rounded-full text-white">
-                        <Puzzle className="w-6 h-6 md:w-8 md:h-8" />
-                      </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Desafíos y Actividades</h3>
+                {/* Desafíos y Actividades */}
+                <div className="bg-[#F0F9F0] p-8 md:p-10 rounded-[3rem] shadow-sm border border-green-100 flex flex-col gap-6">
+                  <div className="flex items-center gap-4">
+                    <div className="bg-[#33A81F] p-3 rounded-full text-white">
+                      <Puzzle className="w-6 h-6 md:w-8 md:h-8" />
                     </div>
-                    <ul className="space-y-3">
-                      {[
-                        "Bingo bíblico",
-                        "Encuentra – Spot It",
-                        "Juego de las 3 pistas",
-                        "Rompecabezas",
-                        "Sigue a Cristo",
-                        "Tres en raya"
-                      ].map((game, i) => (
-                        <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
-                          <div className="w-2 h-2 rounded-full bg-[#33A81F] mt-2.5 shrink-0" />
-                          {game}
-                        </li>
-                      ))}
-                    </ul>
+                    <h3 className="text-2xl md:text-3xl font-headline font-black">Desafíos y Actividades</h3>
                   </div>
+                  <ul className="space-y-3">
+                    {[
+                      "Bingo bíblico",
+                      "Encuentra – Spot It",
+                      "Juego de las 3 pistas",
+                      "Rompecabezas",
+                      "Sigue a Cristo",
+                      "Tres en raya"
+                    ].map((game, i) => (
+                      <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
+                        <div className="w-2 h-2 rounded-full bg-[#33A81F] mt-2.5 shrink-0" />
+                        {game}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               </div>
            </div>
