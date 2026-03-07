@@ -88,11 +88,11 @@ export default function SalesPage() {
               </div>
 
               <h1 className="text-4xl md:text-7xl font-headline font-black leading-tight text-[#002147] px-2 drop-shadow-sm">
-                Saca a tus hijos de las pantallas y <span className="text-accent block md:inline mt-2 md:mt-0">llévalos a la mesa con Jesús</span>
+                Transforma el tiempo en familia en <span className="text-accent">momentos especiales</span> mientras tus hijos <span className="text-accent">aprenden la Palabra de Dios</span>
               </h1>
 
               <p className="text-xl md:text-3xl text-[#002147]/80 font-bold max-w-4xl mx-auto leading-relaxed px-4">
-                Transforma el tiempo en familia en el momento más esperado del día y enseña valores bíblicos a través de la diversión
+                Enseña valores bíblicos a tus hijos de forma divertida con juegos bíblicos interactivos
               </p>
            </div>
         </section>
@@ -237,7 +237,7 @@ export default function SalesPage() {
                 {[
                   "Hacer el aprendizaje de la Biblia más interesante",
                   "Crear momentos especiales en familia",
-                  "Disminuir drásticamente el tiempo de pantalla",
+                  "Disminuir drásticamente el tempo de pantalla",
                   "Enseñar valores cristianos de forma ligera y natural"
                 ].map((benefit, i) => (
                   <div key={i} className="flex flex-col items-center text-center gap-8 bg-white p-12 md:p-16 rounded-[3rem] shadow-xl border-2 border-primary/5 group hover:shadow-2xl transition-all">
