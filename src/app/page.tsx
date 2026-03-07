@@ -406,7 +406,7 @@ export default function SalesPage() {
                   </div>
 
                   <div className="bg-[#002147] py-10 px-8 text-center rounded-t-[1.5rem]">
-                    <h3 className="text-3xl md:text-5xl font-headline font-black text-white">SÚPER KIT</h3>
+                    <h3 className="text-2xl md:text-4xl font-headline font-black text-white uppercase">KIT JUEGOS DE LA FE + BONOS EXCLUSIVOS</h3>
                   </div>
 
                   <div className="p-8 md:p-10 flex-1 relative z-10 space-y-6">
@@ -439,7 +439,7 @@ export default function SalesPage() {
                       size="lg" 
                       className="h-16 md:h-20 w-full text-lg md:text-2xl font-black bg-success text-white hover:bg-success/90 rounded-full shadow-[0_15px_40px_rgba(51,168,31,0.4)] transition-all hover:scale-105 active:scale-95 animate-pulse-cta"
                     >
-                      QUIERO EL SÚPER KIT
+                      QUIERO MI KIT AHORA
                     </Button>
                     <div className="flex justify-center">
                       <div className="flex items-center gap-2 font-black text-sm md:text-base text-black">
