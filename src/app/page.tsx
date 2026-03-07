@@ -237,7 +237,7 @@ export default function SalesPage() {
                 {[
                   "Hacer el aprendizaje de la Biblia más interesante",
                   "Crear momentos especiales en familia",
-                  "Disminuir drásticamente el tempo de pantalla",
+                  "Sacar a los niños de las pantallas",
                   "Enseñar valores cristianos de forma ligera y natural"
                 ].map((benefit, i) => (
                   <div key={i} className="flex flex-col items-center text-center gap-8 bg-white p-12 md:p-16 rounded-[3rem] shadow-xl border-2 border-primary/5 group hover:shadow-2xl transition-all">
