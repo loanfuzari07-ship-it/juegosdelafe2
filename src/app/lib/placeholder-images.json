@@ -27,7 +27,7 @@
     },
     {
       "id": "logo-imgur",
-      "description": "Logo del proyecto Divina Diversión",
+      "description": "Logo del proyecto Divina Diversão",
       "imageUrl": "https://i.imgur.com/kCt4367.png",
       "imageHint": "bible logo"
     },
@@ -111,7 +111,7 @@
     },
     {
       "id": "offer-display",
-      "description": "Display de los ítems del Kit Divina Diversión",
+      "description": "Display de los ítems del Kit Divina Diversão",
       "imageUrl": "https://i.imgur.com/nZglMkp.png",
       "imageHint": "biblical kit"
     },
