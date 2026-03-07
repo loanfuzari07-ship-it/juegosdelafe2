@@ -92,7 +92,7 @@ export default function SalesPage() {
               </h1>
 
               <p className="text-xl md:text-3xl text-[#002147]/80 font-bold max-w-4xl mx-auto leading-relaxed px-4">
-                Enseña valores bíblicos de manera divertida con juegos bíblicos interactivos.
+                Enseña valores bíblicos de manera divertida con juegos bíblicos interactivos
               </p>
            </div>
         </section>
@@ -340,7 +340,7 @@ export default function SalesPage() {
            <div className="max-w-6xl mx-auto space-y-12 md:space-y-20">
               <div className="text-center space-y-4">
                 <h2 className="text-3xl md:text-6xl font-headline font-black text-foreground px-4 leading-tight">
-                  Recibe 4 bonos especiales comprando hoy
+                  Hoy puedes llevarte <span className="text-accent">4 bonos exclusivos</span> completamente gratis
                 </h2>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
