@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useState, useEffect, useRef } from 'react';
@@ -95,7 +94,7 @@ export default function SalesPage() {
 
               {/* Headline */}
               <h1 className="text-4xl md:text-7xl font-headline font-black leading-tight text-[#002147] px-2 drop-shadow-sm">
-                Saca a tus hijos de las pantallas y <span className="text-accent block md:inline mt-2 md:mt-0">¡llévalos a la mesa con Jesús!</span>
+                Saca a tus hijos de las pantallas y <span className="text-accent block md:inline mt-2 md:mt-0">llévalos a la mesa con Jesús</span>
               </h1>
 
               {/* Subheadline */}
@@ -131,7 +130,7 @@ export default function SalesPage() {
               {/* DETAILED GAMES LIST SECTION */}
               <div className="space-y-12 md:space-y-16">
                 <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">
-                  ¡Son +20 Juegos Bíblicos Increíbles!
+                  Son +20 Juegos Bíblicos Increíbles
                 </h2>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
@@ -269,7 +268,7 @@ export default function SalesPage() {
         {/* HOW IT WORKS */}
         <section className="w-full bg-background py-16 md:py-24 px-4">
            <div className="max-w-6xl mx-auto space-y-12 md:space-y-20">
-              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Y todo es muy sencillo...</h2>
+              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Y todo es muy sencillo</h2>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <Card className="border-none bg-white rounded-[3rem] hover:shadow-2xl transition-all overflow-hidden group">
                   <CardContent className="p-10 md:p-12 space-y-6 text-center">
@@ -305,9 +304,9 @@ export default function SalesPage() {
                       <Sparkles className="w-10 h-10" />
                     </div>
                     <div className="space-y-4">
-                      <h4 className="text-2xl md:text-3xl font-headline font-black text-foreground">3. ¡Diviértanse!</h4>
+                      <h4 className="text-2xl md:text-3xl font-headline font-black text-foreground">3. Diviértanse</h4>
                       <p className="text-foreground/70 text-lg md:text-xl font-bold leading-relaxed">
-                        ¡Crea momentos inolvidables en familia con mucha diversión y fe!
+                        Crea momentos inolvidables en familia con mucha diversión y fe
                       </p>
                     </div>
                   </CardContent>
@@ -361,7 +360,7 @@ export default function SalesPage() {
                   { 
                     id: 'bonus-1',
                     title: "Álbum de Estampas Héroes de la Fe", 
-                    desc: "¡Estampas increíbles para pegar, aprender e inspirarse! Con todos los considerados Héroes de la Fe.",
+                    desc: "Estampas increíbles para pegar, aprender e inspirarse Con todos los considerados Héroes de la Fe.",
                     img: bonus1Img
                   },
                   { 

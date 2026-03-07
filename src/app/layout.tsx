@@ -1,10 +1,9 @@
-
 import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Kit Juegos de la Fe - Juegos Bíblicos Interactivos',
-  description: '¡Diversión y crecimiento para toda la familia!',
+  description: 'Diversión y crecimiento para toda la familia',
 };
 
 export default function RootLayout({
