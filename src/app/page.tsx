@@ -395,43 +395,12 @@ export default function SalesPage() {
 
         {/* OFFER BOX */}
         <section id="offer" ref={offerRef} className="w-full bg-[#F0F7FF] py-16 md:py-24 px-4">
-           <div className="max-w-6xl mx-auto space-y-16 md:space-y-24">
-              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Elige el mejor kit para ti</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-                
-                {/* PLANO BÁSICO */}
-                <div className="bg-white rounded-[3rem] p-0 border-2 border-border flex flex-col h-full shadow-lg relative overflow-hidden group hover:border-primary/50 transition-all">
-                  <div className="bg-muted/30 py-8 px-8 border-b border-border text-center">
-                    <h3 className="text-3xl md:text-4xl font-headline font-black text-foreground">KIT BÁSICO</h3>
-                  </div>
-                  <div className="p-8 md:p-12 flex-1 space-y-6">
-                    <div className="space-y-4">
-                      {[
-                        { text: "+20 Juegos Bíblicos Increíbles", icon: <CheckCircle2 className="w-6 h-6 text-muted-foreground shrink-0" /> },
-                        { text: "Guía Simple de Cómo Imprimir", icon: <CheckCircle2 className="w-6 h-6 text-muted-foreground shrink-0" /> }
-                      ].map((item, i) => (
-                        <div key={i} className="flex items-center gap-4 text-left p-4 rounded-2xl bg-muted/20">
-                          {item.icon}
-                          <span className="font-bold text-lg text-foreground/80">{item.text}</span>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div className="p-8 md:p-12 bg-white space-y-6 text-center border-t border-border">
-                    <div className="text-5xl md:text-6xl font-headline font-black text-foreground">$ 10.00</div>
-                    <Button 
-                      onClick={() => handleCheckoutRedirect('https://pay.wiapy.com/4aPzCYv-am')}
-                      size="lg" 
-                      className="h-16 w-full text-xl font-black bg-foreground text-white hover:bg-foreground/90 rounded-full transition-all"
-                    >
-                      QUIERO EL KIT BÁSICO
-                    </Button>
-                  </div>
-                </div>
-
+           <div className="max-w-4xl mx-auto space-y-16 md:space-y-24">
+              <h2 className="text-4xl md:text-8xl font-headline font-black text-center text-foreground px-4">OFERTA EXCLUSIVA</h2>
+              
+              <div className="flex justify-center">
                 {/* SUPER KIT */}
-                <div className="bg-white rounded-[3rem] p-0 border-8 border-[#002147] flex flex-col h-full shadow-[0_30px_60px_rgba(0,33,71,0.15)] relative overflow-visible transform md:scale-105 z-20">
+                <div className="bg-white rounded-[3rem] p-0 border-8 border-[#002147] flex flex-col w-full max-w-2xl shadow-[0_30px_60px_rgba(0,33,71,0.15)] relative overflow-visible transform md:scale-105 z-20">
                   <div className="absolute -top-6 left-1/2 -translate-x-1/2 bg-red-600 text-white font-black px-8 py-2 rounded-full text-lg shadow-xl z-30 whitespace-nowrap">
                     MÁS VENDIDO
                   </div>
@@ -480,7 +449,6 @@ export default function SalesPage() {
                     </div>
                   </div>
                 </div>
-
               </div>
            </div>
         </section>
@@ -534,7 +502,7 @@ export default function SalesPage() {
                   a: "Tan pronto como se confirme el pago, recibirás el material digital directamente en tu e-mail y también por WhatsApp." 
                 },
                 { 
-                  q: "¿Por cuánto tiempo tendré acceso?", 
+                  q: "¿Por cuánto tempo tendré acceso?", 
                   a: "El material es tuyo y podrás utilizarlo siempre que quieras.\nPodrás descargar e imprimir los juegos las veces que desees." 
                 },
                 { 
