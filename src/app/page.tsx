@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useState, useEffect, useRef } from 'react';
@@ -402,7 +401,7 @@ export default function SalesPage() {
                 {/* SUPER KIT */}
                 <div className="bg-white rounded-[3rem] p-0 border-8 border-[#002147] flex flex-col w-full max-w-2xl shadow-[0_30px_60px_rgba(0,33,71,0.15)] relative overflow-visible transform md:scale-105 z-20">
                   <div className="absolute -top-6 left-1/2 -translate-x-1/2 bg-red-600 text-white font-black px-8 py-2 rounded-full text-lg shadow-xl z-30 whitespace-nowrap">
-                    MÁS VENDIDO
+                    89% OFF
                   </div>
 
                   <div className="bg-[#002147] py-10 px-8 text-center rounded-t-[1.5rem]">
@@ -431,20 +430,26 @@ export default function SalesPage() {
 
                   <div className="p-8 md:p-12 bg-[#002147]/5 space-y-6 text-center relative z-10 border-t border-[#002147]/20">
                     <div className="space-y-1">
-                      <span className="text-muted-foreground line-through text-lg font-bold">De $ 127.00 a</span>
-                      <div className="text-7xl md:text-8xl font-headline font-black text-success drop-shadow-sm">$ 27.00</div>
+                      <span className="text-muted-foreground text-lg font-bold">De <span className="line-through">$97</span> hoy solo</span>
+                      <div className="text-7xl md:text-8xl font-headline font-black text-success drop-shadow-sm">$ 9.90</div>
                     </div>
                     <Button 
                       onClick={() => handleCheckoutRedirect('https://pay.wiapy.com/3HL8yRrfWx')}
                       size="lg" 
                       className="h-16 md:h-20 w-full text-lg md:text-2xl font-black bg-success text-white hover:bg-success/90 rounded-full shadow-[0_15px_40px_rgba(51,168,31,0.4)] transition-all hover:scale-105 active:scale-95 animate-pulse-cta"
                     >
-                      QUIERO MI KIT AHORA
+                      QUIERO ACCEDER AHORA
                     </Button>
-                    <div className="flex justify-center">
+                    <div className="flex flex-col items-center gap-6">
                       <div className="flex items-center gap-2 font-black text-sm md:text-base text-black">
                         <Lock className="w-5 h-5 text-success" />
-                        <span>Acceso inmediato • Pago 100% Seguro</span>
+                        <span>Acceso inmediato • Pago único y 100% seguro</span>
+                      </div>
+                      
+                      <div className="bg-white/80 p-6 rounded-2xl border border-[#002147]/10 shadow-sm max-w-md">
+                        <p className="text-sm md:text-base font-bold text-foreground/70 leading-relaxed">
+                          El valor se convertirá automáticamente a la moneda de tu país y los métodos de pago locales estarán disponibles al hacer clic en el botón "QUIERO ACCEDER AHORA".
+                        </p>
                       </div>
                     </div>
                   </div>
