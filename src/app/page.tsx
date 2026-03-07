@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useState, useEffect, useRef } from 'react';
@@ -87,7 +88,7 @@ export default function SalesPage() {
               </div>
 
               <h1 className="text-4xl md:text-7xl font-headline font-black leading-tight text-[#002147] px-2 drop-shadow-sm">
-                Transforma el tiempo en familia en <span className="text-accent">momentos especiales</span> mientras tus hijos <span className="text-accent">aprenden la Palabra de Dios</span>
+                Saca a tus hijos de las pantallas y llévalos a la mesa con Jesús mientras tus hijos <span className="text-accent">aprenden la Palabra de Dios</span> en <span className="text-accent">momentos especiales</span>
               </h1>
 
               <p className="text-xl md:text-3xl text-[#002147]/80 font-bold max-w-4xl mx-auto leading-relaxed px-4">
@@ -559,7 +560,7 @@ export default function SalesPage() {
                 <ul className="space-y-4">
                   <li className="flex items-center justify-center md:justify-start gap-3 text-base sm:text-xl md:text-2xl font-bold">
                     <Mail className="w-5 h-5 md:w-6 md:h-6 shrink-0" />
-                    <span className="break-words">soporte.sabidinhokids@gmail.com</span>
+                    <span className="break-words">lanovdigital@gmail.com</span>
                   </li>
                   <li className="flex items-center justify-center md:justify-start gap-4 text-xl md:text-2xl font-bold">
                     <HelpCircle className="w-6 h-6 shrink-0" />
