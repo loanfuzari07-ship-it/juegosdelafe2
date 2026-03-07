@@ -88,7 +88,7 @@ export default function SalesPage() {
               </div>
 
               <h1 className="text-4xl md:text-7xl font-headline font-black leading-tight text-[#002147] px-2 drop-shadow-sm">
-                Saca a tus hijos de las pantallas y llévalos a la mesa con Jesús mientras tus hijos <span className="text-accent">aprenden la Palabra de Dios</span> en <span className="text-accent">momentos especiales</span>
+                Transforma el tiempo en familia en <span className="text-accent">momentos especiales</span> mientras tus hijos <span className="text-accent">aprenden la Palabra de Dios</span>
               </h1>
 
               <p className="text-xl md:text-3xl text-[#002147]/80 font-bold max-w-4xl mx-auto leading-relaxed px-4">
