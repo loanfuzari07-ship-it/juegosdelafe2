@@ -347,26 +347,26 @@ export default function SalesPage() {
                 {[
                   { 
                     id: 'bonus-1',
-                    title: "Álbum de Estampas Héroes de la Fe", 
-                    desc: "Estampas increíbles para pegar, aprender e inspirarse Con todos los considerados Héroes de la Fe",
+                    title: "Álbum de figuritas: Jesús y los Héroes", 
+                    desc: "Un álbum de figuritas divertido donde Jesús se encuentra con los héroes favoritos de los niños.",
                     img: bonus1Img
                   },
                   { 
                     id: 'bonus-2',
                     title: "Mi Primera Guía de Oración", 
-                    desc: "Una súper guía divertida enseñando al niño a orar, con actividades para desarrollar su espiritualidad",
+                    desc: "Una guía divertida enseñando al niño a orar, con actividades para desarrollar su espiritualidad",
                     img: bonus2Img
                   },
                   { 
                     id: 'bonus-3',
                     title: "Tarjetas de Memorización", 
-                    desc: "Tarjetas de memorización bíblica, para que tu hijo tenga la Palabra de Dios siempre presente",
+                    desc: "Tarjetas con versículos bíblicos para fortalecer la fe y la memoria de los niños.",
                     img: bonus3Img
                   },
                   { 
                     id: 'bonus-4',
-                    title: "6 Juegos Bíblicos Online Interactivos", 
-                    desc: "La pantalla también puede ser tu aliada. Tendrás acceso a 6 juegos bíblicos interactivos para jugar desde el celular o tablet",
+                    title: "Dibujos Animados Bíblicos", 
+                    desc: "La pantalla también puede ser tu aliada. Dibujos que enseñan la Palabra de Dios para ver desde el celular o la tablet.",
                     img: bonus4Img
                   }
                 ].map((bonus, i) => (
