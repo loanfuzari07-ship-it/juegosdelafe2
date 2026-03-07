@@ -15,19 +15,19 @@
     },
     {
       "id": "hero-imgur",
-      "description": "Imagem principal dos jogos bíblicos",
+      "description": "Imagen principal de los juegos bíblicos",
       "imageUrl": "https://i.imgur.com/5O1BtKA.png",
       "imageHint": "biblical games"
     },
     {
       "id": "hero-main-new",
-      "description": "Imagem principal do Kit - Família con Jesús",
-      "imageUrl": "https://i.imgur.com/X3YGola.png",
+      "description": "Imagen principal del Kit - Familia con Jesús",
+      "imageUrl": "https://i.imgur.com/sD1RGoq.png",
       "imageHint": "children bible"
     },
     {
       "id": "logo-imgur",
-      "description": "Logo del proyecto Divina Diversão",
+      "description": "Logo del proyecto Divina Diversión",
       "imageUrl": "https://i.imgur.com/kCt4367.png",
       "imageHint": "bible logo"
     },
