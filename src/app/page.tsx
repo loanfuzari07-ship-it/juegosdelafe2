@@ -15,7 +15,8 @@ import {
   Info,
   Brain,
   Dices,
-  Puzzle
+  Puzzle,
+  Users
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -27,7 +28,6 @@ import {
 } from "@/components/ui/accordion";
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
-// Event Logger
 const logEvent = (name: string, data?: any) => {
   console.log(`[Event: ${name}]`, data || '');
 };
@@ -64,7 +64,6 @@ export default function SalesPage() {
         
         {/* HERO SECTION */}
         <section className="relative w-full pt-4 pb-16 md:pt-8 md:pb-24 px-4 overflow-hidden">
-           {/* Background Image Layer */}
            <div 
              className="absolute inset-0 z-0 pointer-events-none"
              style={{ 
@@ -77,7 +76,6 @@ export default function SalesPage() {
            />
            
            <div className="relative z-10 max-w-7xl mx-auto text-center space-y-8 md:space-y-10">
-              {/* Main Image */}
               <div className="flex justify-center mb-0 mt-0 -mx-4 md:mx-0">
                 <div className="relative w-full max-w-6xl aspect-[4/3] md:aspect-[16/9]">
                   {heroMainImg ? (
@@ -92,14 +90,12 @@ export default function SalesPage() {
                 </div>
               </div>
 
-              {/* Headline */}
               <h1 className="text-4xl md:text-7xl font-headline font-black leading-tight text-[#002147] px-2 drop-shadow-sm">
                 Saca a tus hijos de las pantallas y <span className="text-accent block md:inline mt-2 md:mt-0">llévalos a la mesa con Jesús</span>
               </h1>
 
-              {/* Subheadline */}
               <p className="text-xl md:text-3xl text-[#002147]/80 font-bold max-w-4xl mx-auto leading-relaxed px-4">
-                Transforma el tiempo en familia en el momento más esperado del día y enseña valores bíblicos a través de la diversión.
+                Transforma el tiempo en familia en el momento más esperado del día y enseña valores bíblicos a través de la diversión
               </p>
            </div>
         </section>
@@ -108,7 +104,6 @@ export default function SalesPage() {
         <section className="w-full bg-white py-16 md:py-24 px-4">
            <div className="max-w-6xl mx-auto space-y-12 md:space-y-20">
               
-              {/* Marquee Showcase */}
               <div className="relative w-full overflow-hidden py-4 -mt-12 md:-mt-20">
                 <div className="animate-marquee flex items-center gap-6">
                   {[...vitrineImages, ...vitrineImages].map((img, i) => (
@@ -127,38 +122,13 @@ export default function SalesPage() {
                 </div>
               </div>
 
-              {/* DETAILED GAMES LIST SECTION */}
               <div className="space-y-12 md:space-y-16">
                 <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">
                   Son +20 Juegos Bíblicos Increíbles
                 </h2>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-                  {/* Memória e Associação */}
-                  <div className="bg-[#FFFCEB] p-8 md:p-10 rounded-[3rem] shadow-sm border border-yellow-100 flex flex-col gap-6">
-                    <div className="flex items-center gap-4">
-                      <div className="bg-[#F5C73D] p-3 rounded-full text-white">
-                        <Brain className="w-6 h-6 md:w-8 md:h-8" />
-                      </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Memoria y Asociación</h3>
-                    </div>
-                    <ul className="space-y-3">
-                      {[
-                        "Juego de Memoria de Versículos",
-                        "Memoria – Parejas Bíblicas",
-                        "Mico Bíblico",
-                        "Mico Bíblico Parejas",
-                        "Dominó – Milagros de Jesús"
-                      ].map((game, i) => (
-                        <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
-                          <div className="w-2 h-2 rounded-full bg-[#F5C73D] mt-2.5 shrink-0" />
-                          {game}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  {/* Perguntas e Descoberta */}
+                  {/* Preguntas y Descubrimiento */}
                   <div className="bg-[#F0F7FF] p-8 md:p-10 rounded-[3rem] shadow-sm border border-blue-100 flex flex-col gap-6">
                     <div className="flex items-center gap-4">
                       <div className="bg-[#0080FF] p-3 rounded-full text-white">
@@ -168,13 +138,11 @@ export default function SalesPage() {
                     </div>
                     <ul className="space-y-3">
                       {[
-                        "Quién Soy Yo Bíblico",
-                        "Quién Soy Yo Parejas",
-                        "¿Qué Libro es Este?",
+                        "¿Sí está en la Biblia",
+                        "¿Qué libro de la Biblia es este",
+                        "¿Quién soy yo",
                         "Quiz Bíblico",
-                        "Está en la Biblia",
-                        "Verdad o Mentira Bíblico",
-                        "Juego de las 3 Pistas"
+                        "Bíblicamente"
                       ].map((game, i) => (
                         <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
                           <div className="w-2 h-2 rounded-full bg-[#0080FF] mt-2.5 shrink-0" />
@@ -184,21 +152,43 @@ export default function SalesPage() {
                     </ul>
                   </div>
 
-                  {/* Clássicos da Bíblia */}
-                  <div className="bg-[#F7FBEB] p-8 md:p-10 rounded-[3rem] shadow-sm border border-secondary/20 flex flex-col gap-6">
+                  {/* Memoria y Asociación */}
+                  <div className="bg-[#FFFCEB] p-8 md:p-10 rounded-[3rem] shadow-sm border border-yellow-100 flex flex-col gap-6">
                     <div className="flex items-center gap-4">
-                      <div className="bg-[#BDE630] p-3 rounded-full text-foreground">
-                        <Dices className="w-6 h-6 md:w-8 md:h-8" />
+                      <div className="bg-[#F5C73D] p-3 rounded-full text-white">
+                        <Brain className="w-6 h-6 md:w-8 md:h-8" />
                       </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Clásicos de la Biblia</h3>
+                      <h3 className="text-2xl md:text-3xl font-headline font-black">Memoria y Asociación</h3>
                     </div>
                     <ul className="space-y-3">
                       {[
-                        "Bingo de Jesús",
-                        "Juego del Gato (3 en raya)",
-                        "Uno Bíblico",
-                        "Super Triunfo Libros",
-                        "Sigue a Cristo"
+                        "Jogo da Memória",
+                        "Jogo da Memória 2",
+                        "Dominó",
+                        "Uno Bíblico"
+                      ].map((game, i) => (
+                        <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
+                          <div className="w-2 h-2 rounded-full bg-[#F5C73D] mt-2.5 shrink-0" />
+                          {game}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  {/* Personajes e Historias */}
+                  <div className="bg-[#F7FBEB] p-8 md:p-10 rounded-[3rem] shadow-sm border border-secondary/20 flex flex-col gap-6">
+                    <div className="flex items-center gap-4">
+                      <div className="bg-[#BDE630] p-3 rounded-full text-foreground">
+                        <Users className="w-6 h-6 md:w-8 md:h-8" />
+                      </div>
+                      <h3 className="text-2xl md:text-3xl font-headline font-black">Personajes e Historias</h3>
+                    </div>
+                    <ul className="space-y-3">
+                      {[
+                        "Animales del Arca",
+                        "Juego del Mono Bíblico",
+                        "Mono Bíblico Parejas",
+                        "Juego de las Emociones Bíblico"
                       ].map((game, i) => (
                         <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
                           <div className="w-2 h-2 rounded-full bg-[#BDE630] mt-2.5 shrink-0" />
@@ -208,21 +198,22 @@ export default function SalesPage() {
                     </ul>
                   </div>
 
-                  {/* Atividade e Desafios */}
+                  {/* Desafío y Actividades */}
                   <div className="bg-[#F0F9F0] p-8 md:p-10 rounded-[3rem] shadow-sm border border-green-100 flex flex-col gap-6">
                     <div className="flex items-center gap-4">
                       <div className="bg-[#33A81F] p-3 rounded-full text-white">
                         <Puzzle className="w-6 h-6 md:w-8 md:h-8" />
                       </div>
-                      <h3 className="text-2xl md:text-3xl font-headline font-black">Actividades y Desafíos</h3>
+                      <h3 className="text-2xl md:text-3xl font-headline font-black">Desafío y Actividades</h3>
                     </div>
                     <ul className="space-y-3">
                       {[
-                        "Bíblicamente",
-                        "Encuéntralo – Spot It",
-                        "Juego de Emociones Bíblicas",
-                        "Pasatiempo Bíblico",
-                        "Rompecabezas"
+                        "Bingo Bíblico",
+                        "Encuentre – Spot It",
+                        "Juego de las 3 Pistas",
+                        "Rompe Cabezas",
+                        "Sigue a Cristo",
+                        "Tres en Raya"
                       ].map((game, i) => (
                         <li key={i} className="flex items-start gap-3 text-lg md:text-xl font-bold text-foreground/80">
                           <div className="w-2 h-2 rounded-full bg-[#33A81F] mt-2.5 shrink-0" />
@@ -241,7 +232,7 @@ export default function SalesPage() {
            <div className="max-w-6xl mx-auto space-y-12 md:space-y-16">
               <div className="text-center space-y-6">
                 <h2 className="text-3xl md:text-6xl font-headline font-black text-foreground px-4 leading-tight">
-                  El Kit Juegos de la Fe fue creado exactamente para:
+                  El Kit Juegos de la Fe fue creado exactamente para
                 </h2>
               </div>
 
@@ -292,7 +283,7 @@ export default function SalesPage() {
                     <div className="space-y-4">
                       <h4 className="text-2xl md:text-3xl font-headline font-black text-foreground">2. Imprime Fácil</h4>
                       <p className="text-foreground/70 text-lg md:text-xl font-bold leading-relaxed">
-                        Enviamos una guía simple de cómo imprimir y guardar para que no haya errores.
+                        Enviamos una guía simple de cómo imprimir y guardar para que no haya errores
                       </p>
                     </div>
                   </CardContent>
@@ -319,7 +310,7 @@ export default function SalesPage() {
                     <Info className="w-10 h-10 text-primary shrink-0" />
                   </div>
                   <p className="text-xl md:text-3xl font-black text-foreground leading-tight">
-                    Todos los juegos vienen con manual e instrucciones de cómo jugar, simple y fácil.
+                    Todos los juegos vienen con manual e instrucciones de cómo jugar, simple y fácil
                   </p>
                 </div>
               </div>
@@ -329,7 +320,7 @@ export default function SalesPage() {
         {/* TESTIMONIALS */}
         <section className="w-full bg-[#F0F7FF] py-16 md:py-24 px-4 text-center">
            <div className="max-w-6xl mx-auto space-y-12 md:space-y-16 text-center">
-              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Quienes lo compraron, lo amaron:</h2>
+              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Quienes lo compraron, lo amaron</h2>
               <div className="max-w-5xl mx-auto">
                 <div className="relative w-full rounded-[3rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.15)]">
                   {testimonialsImg ? (
@@ -352,7 +343,7 @@ export default function SalesPage() {
            <div className="max-w-6xl mx-auto space-y-12 md:space-y-20">
               <div className="text-center space-y-4">
                 <h2 className="text-3xl md:text-6xl font-headline font-black text-foreground px-4 leading-tight">
-                  Recibe 4 bonos especiales comprando hoy:
+                  Recibe 4 bonos especiales comprando hoy
                 </h2>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
@@ -360,25 +351,25 @@ export default function SalesPage() {
                   { 
                     id: 'bonus-1',
                     title: "Álbum de Estampas Héroes de la Fe", 
-                    desc: "Estampas increíbles para pegar, aprender e inspirarse Con todos los considerados Héroes de la Fe.",
+                    desc: "Estampas increíbles para pegar, aprender e inspirarse Con todos los considerados Héroes de la Fe",
                     img: bonus1Img
                   },
                   { 
                     id: 'bonus-2',
                     title: "Mi Primera Guía de Oración", 
-                    desc: "Una súper guía divertida enseñando al niño a orar, con actividades para desarrollar su espiritualidad.",
+                    desc: "Una súper guía divertida enseñando al niño a orar, con actividades para desarrollar su espiritualidad",
                     img: bonus2Img
                   },
                   { 
                     id: 'bonus-3',
                     title: "Tarjetas de Memorización", 
-                    desc: "Tarjetas de memorización bíblica, para que tu hijo tenga la Palabra de Dios siempre presente.",
+                    desc: "Tarjetas de memorización bíblica, para que tu hijo tenga la Palabra de Dios siempre presente",
                     img: bonus3Img
                   },
                   { 
                     id: 'bonus-4',
                     title: "6 Juegos Bíblicos Online Interactivos", 
-                    desc: "La pantalla también puede ser tu aliada. Tendrás acceso a 6 juegos bíblicos interactivos para jugar desde el celular o tablet.",
+                    desc: "La pantalla también puede ser tu aliada. Tendrás acceso a 6 juegos bíblicos interactivos para jugar desde el celular o tablet",
                     img: bonus4Img
                   }
                 ].map((bonus, i) => (
@@ -408,7 +399,7 @@ export default function SalesPage() {
         {/* OFFER BOX */}
         <section id="offer" ref={offerRef} className="w-full bg-[#F0F7FF] py-16 md:py-24 px-4">
            <div className="max-w-6xl mx-auto space-y-16 md:space-y-24">
-              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Elige el mejor kit para ti:</h2>
+              <h2 className="text-3xl md:text-6xl font-headline font-black text-center text-foreground px-4">Elige el mejor kit para ti</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
                 
                 {/* PLANO BÁSICO */}
@@ -445,7 +436,7 @@ export default function SalesPage() {
                 {/* SUPER KIT */}
                 <div className="bg-white rounded-[3rem] p-0 border-8 border-[#002147] flex flex-col h-full shadow-[0_30px_60px_rgba(0,33,71,0.15)] relative overflow-visible transform md:scale-105 z-20">
                   <div className="absolute -top-6 left-1/2 -translate-x-1/2 bg-red-600 text-white font-black px-8 py-2 rounded-full text-lg shadow-xl z-30 animate-pulse whitespace-nowrap">
-                    🔥 MÁS VENDIDO
+                    MÁS VENDIDO
                   </div>
 
                   <div className="bg-[#002147] py-10 px-8 text-center rounded-t-[1.5rem]">
@@ -513,7 +504,7 @@ export default function SalesPage() {
             <div className="space-y-4">
               <h2 className="text-3xl md:text-5xl font-headline font-black text-foreground">Garantía Total de 30 días</h2>
               <p className="text-xl md:text-2xl text-foreground/80 font-bold px-2 leading-relaxed">
-                Si no quedas 100% satisfecho con el material, te devolvemos tu dinero íntegramente en un plazo de 30 días. Simple y sin complicaciones.
+                Si no quedas 100% satisfecho con el material, te devolvemos tu dinero íntegramente en un plazo de 30 días. Simple y sin complicaciones
               </p>
             </div>
           </div>
@@ -579,8 +570,8 @@ export default function SalesPage() {
                 ) : null}
               </div>
               <div className="space-y-2">
-                <p className="text-lg font-bold">© 2026 Todos los derechos reservados.</p>
-                <p className="text-sm font-medium opacity-80">Enseñando la Palabra de forma divertida y en familia.</p>
+                <p className="text-lg font-bold">© 2026 Todos los derechos reservados</p>
+                <p className="text-sm font-medium opacity-80">Enseñando la Palabra de forma divertida y en familia</p>
               </div>
            </div>
 
