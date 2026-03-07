@@ -92,7 +92,7 @@ export default function SalesPage() {
               </h1>
 
               <p className="text-xl md:text-3xl text-[#002147]/80 font-bold max-w-4xl mx-auto leading-relaxed px-4">
-                Enseña valores bíblicos a tus hijos de forma divertida con juegos bíblicos interactivos
+                Enseña valores bíblicos de manera divertida con juegos bíblicos interactivos.
               </p>
            </div>
         </section>
