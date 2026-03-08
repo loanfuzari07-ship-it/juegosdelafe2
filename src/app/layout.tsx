@@ -22,7 +22,7 @@ export default function RootLayout({
         <script
           dangerouslySetInnerHTML={{
             __html: `
-              window.pixelId = "69aa0418f36d422d4454f336";
+              window.pixelId = "69acbbfd3d8b23c6f532ab9a";
               var a = document.createElement("script");
               a.setAttribute("async", "");
               a.setAttribute("defer", "");
@@ -33,7 +33,6 @@ export default function RootLayout({
         />
         <script
           src="https://cdn.utmify.com.br/scripts/utms/latest.js"
-          data-utmify-prevent-xcod-sck
           data-utmify-prevent-subids
           async
           defer
