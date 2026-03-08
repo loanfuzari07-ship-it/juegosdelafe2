@@ -22,7 +22,7 @@ export default function RootLayout({
         <script
           dangerouslySetInnerHTML={{
             __html: `
-              window.pixelId = "69acbbfd3d8b23c6f532ab9a";
+              window.pixelId = "69acc0022dd51d556faa79af";
               var a = document.createElement("script");
               a.setAttribute("async", "");
               a.setAttribute("defer", "");
